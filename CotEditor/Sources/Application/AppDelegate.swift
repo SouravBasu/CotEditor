@@ -54,7 +54,6 @@ extension Logger {
 @MainActor @objc protocol SyntaxChanging: AnyObject {
     
     func changeSyntax(_ sender: NSMenuItem)
-    func recolorAll(_ sender: Any?)
 }
 
 
@@ -192,15 +191,16 @@ extension Logger {
     
     func applicationShouldTerminate(_ sender: NSApplication) -> NSApplication.TerminateReply {
         
-        if UserDefaults.standard[.syncsSettings] || CloudSettingsManager.shared.hasPendingSave {
-            Task {
-                await CloudSettingsManager.shared.flush()
-                sender.reply(toApplicationShouldTerminate: true)
-            }
-            return .terminateLater
+        CloudSettingsManager.shared.savePendingChanges()
+        
+        guard CloudSettingsManager.shared.hasPendingSave else { return .terminateNow }
+        
+        Task {
+            await CloudSettingsManager.shared.flush()
+            sender.reply(toApplicationShouldTerminate: true)
         }
         
-        return .terminateNow
+        return .terminateLater
     }
     
     
@@ -341,7 +341,7 @@ extension Logger {
     /// Shows the What's New panel.
     @IBAction func showWhatsNew(_ sender: Any?) {
         
-        let panel = self.whatsNewPanel ?? NSPanel(view: WhatsNewView())
+        let panel = self.whatsNewPanel ?? NSPanel(view: WhatsNewView(), title: String(localized: "What’s New in CotEditor", table: "WhatsNew", comment: "window title"))
         self.whatsNewPanel = panel
         
         panel.makeKeyAndOrderFront(sender)
@@ -464,7 +464,7 @@ extension Logger {
         
         // open as document
         do {
-            let document = try (NSDocumentController.shared as! DocumentController).openUntitledDocument(content: report.template, title: report.title, display: true)
+            let document = try (NSDocumentController.shared as! DocumentController).openUntitledDocument(content: report.template, title: report.title)
             document.setSyntax(name: SyntaxName.markdown)
         } catch {
             NSApp.presentError(error)
@@ -540,6 +540,13 @@ extension Logger {
         
         SnippetManager.shared.menu = self.snippetMenu!
         ScriptManager.shared.menu = self.scriptMenu!
+        
+        // name the Script menu by its title for VoiceOver, instead of the description of its image
+        if let scriptMenu = self.scriptMenu,
+           let menuItem = scriptMenu.supermenu?.items.first(where: { $0.submenu === scriptMenu })
+        {
+            menuItem.setAccessibilityTitle(menuItem.title)
+        }
         
         // build Unicode normalization menu items
         self.normalizationMenu?.items = (UnicodeNormalizationForm.standardForms + [nil] +
@@ -630,9 +637,8 @@ private extension NSPanel {
     ///
     /// - Parameters:
     ///   - view: The SwiftUI view.
-    ///   - hidesTitleButtons: If `true`, the close/miniaturize/zoom buttons are hidden.
     ///   - title: The window title mainly for the accessibility.
-    convenience init(view: some View, hidesTitleButtons: Bool = false, title: String? = nil) {
+    convenience init(view: some View, title: String) {
         
         let viewController = NSHostingController(rootView: view)
         viewController.safeAreaRegions = []
@@ -644,19 +650,7 @@ private extension NSPanel {
         self.titlebarAppearsTransparent = true
         self.hidesOnDeactivate = false
         self.setContentSize(viewController.view.intrinsicContentSize)
-        if title == nil {
-            self.toolbar = NSToolbar()
-        }
-        
-        if hidesTitleButtons {
-            self.standardWindowButton(.closeButton)?.isHidden = true
-            self.standardWindowButton(.miniaturizeButton)?.isHidden = true
-            self.standardWindowButton(.zoomButton)?.isHidden = true
-        }
-        
-        if let title {
-            self.title = title
-        }
+        self.title = title
         
         self.center()
     }

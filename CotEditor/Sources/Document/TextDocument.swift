@@ -132,12 +132,11 @@ extension NSTextView: EditorCounter.Source { }
         
         self.syntaxController = SyntaxController(textStorage: self.textStorage, syntax: Syntax.none, name: SyntaxName.none)
         self.lineEndingScanner = LineEndingScanner(textStorage: self.textStorage, lineEnding: lineEnding)
-        self.counter = EditorCounter()
+        self.counter = EditorCounter(lineRangeCalculator: self.lineEndingScanner)
         
         super.init()
         
         self.counter.source = { [weak self] in self?.textView }
-        self.counter.lineRangeCalculator = self.lineEndingScanner
         
         self.defaultObservers = [
             UserDefaults.standard.publisher(for: .autoLinkDetection, initial: true)
@@ -206,6 +205,19 @@ extension NSTextView: EditorCounter.Source { }
             let rawValue = coder.decodeInteger(forKey: SerializationKey.encoding)
             self.fileEncoding = FileEncoding(encoding: String.Encoding(rawValue: UInt(rawValue)))
         }
+    }
+    
+    
+    override func restoreWindow(withIdentifier identifier: NSUserInterfaceItemIdentifier, state: NSCoder, completionHandler: @escaping @Sendable (NSWindow?, (any Error)?) -> Void) {
+        
+        // apply the syntax before making the window so that the mode applied afterward does not override the restored editor states
+        if let syntaxName = state.decodeObject(of: NSString.self, forKey: SerializationKey.syntax) as? String,
+           (try? SyntaxManager.shared.setting(name: syntaxName)) != nil
+        {
+            self.setSyntax(name: syntaxName)
+        }
+        
+        super.restoreWindow(withIdentifier: identifier, state: state, completionHandler: completionHandler)
     }
     
     

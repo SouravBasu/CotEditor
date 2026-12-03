@@ -86,7 +86,6 @@ final class EditorTextView: NSTextView, CurrentLineHighlighting, MultiCursorEdit
     // MARK: Public Properties
     
     var lineEnding: LineEnding = .lf
-    var defaultFontType: FontType = .standard
     
     var theme: Theme?  { didSet { self.applyTheme() } }
     
@@ -468,7 +467,7 @@ final class EditorTextView: NSTextView, CurrentLineHighlighting, MultiCursorEdit
             !self.isShowingCompletion
         else { return super.keyDown(with: event) }
         
-        switch bindings.action(for: event) {
+        switch bindings.action(for: event, layoutOrientation: self.layoutOrientation) {
             case .perform(let command):
                 self.doCommand(by: command.action)
             case .suppress:
@@ -953,6 +952,8 @@ final class EditorTextView: NSTextView, CurrentLineHighlighting, MultiCursorEdit
             // Change the font in characters.md to reproduce this issue (2022-05, macOS 12)
             super.font = font
             self.typingAttributes[.font] = font
+            
+            self.invalidateRestorableState()
         }
     }
     
@@ -1685,7 +1686,7 @@ final class EditorTextView: NSTextView, CurrentLineHighlighting, MultiCursorEdit
         else { return }
         
         let selectedRange = self.selectedRange
-        let ranges = try await { @concurrent [string = self.string.immutable] () async throws(CancellationError) -> [NSRange] in
+        let ranges: [NSRange] = try await { @concurrent [string = self.string.immutable] () async throws(CancellationError) in
             try string.instanceRangesOfWord(at: selectedRange)
                 .filter { $0 != selectedRange }
         }()

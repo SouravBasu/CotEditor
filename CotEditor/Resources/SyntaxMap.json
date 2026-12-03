@@ -27,6 +27,12 @@
       "applescript"
     ]
   },
+  "AsciiDoc" : {
+    "extensions" : [
+      "adoc",
+      "asciidoc"
+    ]
+  },
   "Assembly" : {
     "extensions" : [
       "s",
@@ -408,6 +414,11 @@
       "pgsql"
     ]
   },
+  "SRT" : {
+    "extensions" : [
+      "srt"
+    ]
+  },
   "SVG" : {
     "extensions" : [
       "svg"
@@ -505,6 +516,11 @@
     "extensions" : [
       "v",
       "sv"
+    ]
+  },
+  "WebVTT" : {
+    "extensions" : [
+      "vtt"
     ]
   },
   "XML" : {

@@ -117,23 +117,24 @@ struct PortableSettingsDocument: FileDocument, Identifiable, Sendable {
         guard
             file.isDirectory,
             let fileWrappers = file.fileWrappers,
-            let infoData = fileWrappers[Info.filename]?.regularFileContents
+            let infoData = fileWrappers[Info.filename]?.fileContents
         else { throw CocoaError(.fileReadCorruptFile) }
         
         self.info = try PropertyListDecoder().decode(Info.self, from: infoData)
         
         guard
-            let defaultsData = fileWrappers[WrapperKey.defaults]?.regularFileContents,
+            let defaultsData = fileWrappers[WrapperKey.defaults]?.fileContents,
             let plist = try PropertyListSerialization.propertyList(from: defaultsData, format: nil) as? [String: Any]
         else { throw CocoaError(.propertyListReadCorrupt) }
         
         self.defaults = plist.compactMapValues(PropertyListValue.init)
         
-        self.menuKeyBindings = fileWrappers[WrapperKey.keyBindings]?.fileWrappers?[WrapperKey.shortcuts]?.regularFileContents
-        self.textKeyBindings = fileWrappers[WrapperKey.keyBindings]?.fileWrappers?[WrapperKey.textKeyBindings]?.regularFileContents
-        self.replacements = fileWrappers[WrapperKey.replacements]?.fileWrappers?.compactMapValues(\.persistable) ?? [:]
-        self.syntaxes = fileWrappers[WrapperKey.syntaxes]?.fileWrappers?.compactMapValues(\.persistable) ?? [:]
-        self.themes = fileWrappers[WrapperKey.themes]?.fileWrappers?.compactMapValues(\.persistable) ?? [:]
+        let keyBindings = fileWrappers[WrapperKey.keyBindings]?.directoryContents
+        self.menuKeyBindings = keyBindings?[WrapperKey.shortcuts]?.fileContents
+        self.textKeyBindings = keyBindings?[WrapperKey.textKeyBindings]?.fileContents
+        self.replacements = fileWrappers[WrapperKey.replacements]?.persistableChildren ?? [:]
+        self.syntaxes = fileWrappers[WrapperKey.syntaxes]?.persistableChildren ?? [:]
+        self.themes = fileWrappers[WrapperKey.themes]?.persistableChildren ?? [:]
     }
     
     
@@ -222,7 +223,7 @@ struct PortableSettingsDocument: FileDocument, Identifiable, Sendable {
     /// The names of file scopes bundled in the receiver.
     private var fileScopes: [String] {
         
-        switch self.defaults[DefaultKeys.folderFindSavedScopes.rawValue] {
+        switch self.defaults[DefaultKeys.folderFindSavedScopes] {
             case .dictionary(let dictionary):
                 Array(dictionary.keys)
             default:
@@ -293,7 +294,9 @@ struct PortableSettingsDocument: FileDocument, Identifiable, Sendable {
         
         if types.contains(.syntaxes) {
             for (name, payload) in self.syntaxes {
-                try SyntaxManager.shared.importSetting(.payload(payload), name: name.deletingPathExtension, overwrite: true)
+                // -> Packages don't conform to `.data`.
+                let type = name.pathExtension.flatMap { UTType(filenameExtension: $0, conformingTo: .item) }
+                try SyntaxManager.shared.importSetting(.payload(payload), name: name.deletingPathExtension, type: type, overwrite: true)
             }
         }
         
@@ -308,8 +311,7 @@ struct PortableSettingsDocument: FileDocument, Identifiable, Sendable {
             let defaults = self.defaults.filter { portableKeys.contains($0.key) }
             
             userDefaults.setValuesForKeys(defaults.mapValues(\.any))
-        }
-        if types.contains(.settings) {
+            
             if let menuKeyBindings {
                 try KeyBindingManager.shared.importMenuSetting(data: menuKeyBindings)
             }
@@ -346,15 +348,26 @@ extension PortableSettingsDocument.Info {
 
 private extension FileWrapper {
     
+    /// The contents of the regular file, or `nil` for the other types (`regularFileContents` raises an exception for them).
+    var fileContents: Data?  { self.isRegularFile ? self.regularFileContents : nil }
+    
+    
+    /// The child file wrappers of the directory, or `nil` for the other types (`fileWrappers` raises an exception for them).
+    var directoryContents: [String: FileWrapper]?  { self.isDirectory ? self.fileWrappers : nil }
+    
+    
+    /// The persisted representations of the child items except hidden files, keyed by filename.
+    var persistableChildren: [String: any Persistable] {
+        
+        (self.directoryContents ?? [:])
+            .filter { !$0.key.hasPrefix(".") }
+            .compactMapValues(\.persistable)
+    }
+    
+    
     /// The persisted representation of the receiver, if supported for settings archives.
     var persistable: (any Persistable)? {
         
-        if self.isDirectory {
-            self
-        } else if self.isRegularFile {
-            self.regularFileContents
-        } else {
-            nil
-        }
+        self.isDirectory ? self : self.fileContents
     }
 }

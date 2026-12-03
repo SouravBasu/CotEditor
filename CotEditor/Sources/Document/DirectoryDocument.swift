@@ -68,6 +68,12 @@ final class DirectoryDocument: NSDocument {
         didSet {
             Task { @MainActor in
                 NotificationCenter.default.post(NSDocument.DidChangeFileURLMessage(), subject: self)
+                
+                // workaround the issue that subitem changes are notified only for the location where the presenter was registered (2026-11, macOS 27.2, FB25612177)
+                if NSFileCoordinator.filePresenters.contains(where: { $0 === self }) {
+                    NSFileCoordinator.removeFilePresenter(self)
+                    NSFileCoordinator.addFilePresenter(self)
+                }
             }
         }
     }
@@ -566,7 +572,7 @@ final class DirectoryDocument: NSDocument {
             }
             
             for document in documentsToClose {
-                self.documents.removeFirst(document)
+                self.documents.removeFirst(element: document)
                 document.close()
             }
             self.invalidateRestorableState()
@@ -635,7 +641,7 @@ final class DirectoryDocument: NSDocument {
                 self.windowController?.fileDocument = nil
                 self.currentDocument = nil
             }
-            self.documents.removeFirst(document)
+            self.documents.removeFirst(element: document)
             self.invalidateRestorableState()
             
             if let document = document as? TextDocument {
@@ -761,7 +767,7 @@ final class DirectoryDocument: NSDocument {
         // -> postpone closing opened document if edited
         for document in self.documents where !document.isDocumentEdited && document != self.currentDocument {
             document.close()
-            self.documents.removeFirst(document)
+            self.documents.removeFirst(element: document)
         }
         self.invalidateRestorableState()
     }

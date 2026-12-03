@@ -46,6 +46,12 @@
             "value" : "डिलीट"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Törlés"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -78,7 +84,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Exclusão"
           }
         },
@@ -165,6 +171,12 @@
             "value" : "संपादन"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Szerkesztés"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -197,7 +209,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Edição"
           }
         },
@@ -284,6 +296,12 @@
             "value" : "मूवमेंट"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mozgás"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -316,7 +334,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Movimentação"
           }
         },
@@ -403,6 +421,12 @@
             "value" : "स्क्रॉलिंग"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Görgetés"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -435,7 +459,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Rolagem"
           }
         },
@@ -522,6 +546,12 @@
             "value" : "चयन"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -554,7 +584,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Seleção"
           }
         },
@@ -641,6 +671,12 @@
             "value" : "पंक्ति के आरंभ तक डिलीट करें"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Törlés a sor elejéig"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -673,7 +709,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Apagar até o Início da Linha"
           }
         },
@@ -760,6 +796,12 @@
             "value" : "अनुच्छेद के आरंभ तक डिलीट करें"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Törlés a bekezdés elejéig"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -792,7 +834,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Apagar até o Início do Parágrafo"
           }
         },
@@ -879,6 +921,12 @@
             "value" : "पंक्ति के अंत तक डिलीट करें"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Törlés a sor végéig"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -911,7 +959,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Apagar até o Final da Linha"
           }
         },
@@ -998,6 +1046,12 @@
             "value" : "अनुच्छेद के अंत तक डिलीट करें"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Törlés a bekezdés végéig"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1030,7 +1084,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Apagar até o Final do Parágrafo"
           }
         },
@@ -1117,6 +1171,12 @@
             "value" : "पिछला शब्द डिलीट करें"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Szó törlése visszafelé"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1149,7 +1209,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Apagar Palavra Anterior"
           }
         },
@@ -1236,6 +1296,12 @@
             "value" : "अगला शब्द डिलीट करें"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Szó törlése előre"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1268,7 +1334,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Apagar Próxima Palavra"
           }
         },
@@ -1355,6 +1421,12 @@
             "value" : "एक वर्ण पीछे जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mozgás visszafelé egy karakterrel"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1387,7 +1459,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover um Caractere para Trás"
           }
         },
@@ -1474,6 +1546,12 @@
             "value" : "चयन बढ़ाते हुए एक वर्ण पीछे जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés kibővítése visszafelé egy karakterrel"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1506,7 +1584,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover um Caractere para Trás Estendendo a Seleção"
           }
         },
@@ -1593,6 +1671,12 @@
             "value" : "एक पंक्ति नीचे जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mozgás lefelé egy sorral"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1625,7 +1709,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover uma Linha para Baixo"
           }
         },
@@ -1712,6 +1796,12 @@
             "value" : "चयन बढ़ाते हुए एक पंक्ति नीचे जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés kibővítése lefelé egy sorral"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1744,7 +1834,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover uma Linha para Baixo Estendendo a Seleção"
           }
         },
@@ -1831,6 +1921,12 @@
             "value" : "एक वर्ण आगे जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mozgás előre egy karakterrel"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1863,7 +1959,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover um Caractere para Frente"
           }
         },
@@ -1950,6 +2046,12 @@
             "value" : "चयन बढ़ाते हुए एक वर्ण आगे जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés kibővítése előre egy karakterrel"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1982,7 +2084,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover um Caractere para Frente Estendendo a Seleção"
           }
         },
@@ -2069,6 +2171,12 @@
             "value" : "चयन बढ़ाते हुए बाएँ जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés kibővítése balra egy karakterrel"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2101,7 +2209,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover à Esquerda Estendendo a Seleção"
           }
         },
@@ -2188,6 +2296,12 @@
             "value" : "चयन बढ़ाते हुए एक अनुच्छेद पीछे जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés kibővítése visszafelé egy bekezdéssel"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2220,7 +2334,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover um Parágrafo para Trás Estendendo a Seleção"
           }
         },
@@ -2307,6 +2421,12 @@
             "value" : "चयन बढ़ाते हुए एक अनुच्छेद आगे जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés kibővítése előre egy bekezdéssel"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2339,7 +2459,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover um Parágrafo para Frente Estendendo a Seleção"
           }
         },
@@ -2426,6 +2546,12 @@
             "value" : "चयन बढ़ाते हुए दाएँ जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés kibővítése jobbra egy karakterrel"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2458,7 +2584,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover à Direita Estendendo a Seleção"
           }
         },
@@ -2545,6 +2671,12 @@
             "value" : "दस्तावेज़ के आरंभ में जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mozgás a dokumentum elejére"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2577,7 +2709,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover ao Início do Documento"
           }
         },
@@ -2664,6 +2796,12 @@
             "value" : "चयन बढ़ाते हुए दस्तावेज़ के आरंभ में जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés kibővítése a dokumentum elejéig"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2696,7 +2834,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover ao Início do Documento Estendendo a Seleção"
           }
         },
@@ -2783,6 +2921,12 @@
             "value" : "अनुच्छेद के आरंभ में जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mozgás a bekezdés elejére"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2815,7 +2959,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover ao Início do Parágrafo"
           }
         },
@@ -2902,6 +3046,12 @@
             "value" : "चयन बढ़ाते हुए अनुच्छेद के आरंभ में जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés kibővítése a bekezdés elejéig"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2934,7 +3084,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover ao Início do Parágrafo Estendendo a Seleção"
           }
         },
@@ -3021,6 +3171,12 @@
             "value" : "दस्तावेज़ के अंत में जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mozgás a dokumentum végére"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3053,7 +3209,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover ao Final do Documento"
           }
         },
@@ -3140,6 +3296,12 @@
             "value" : "चयन बढ़ाते हुए दस्तावेज़ के अंत में जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés kibővítése a dokumentum végéig"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3172,7 +3334,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover ao Final do Documento Estendendo a Seleção"
           }
         },
@@ -3259,6 +3421,12 @@
             "value" : "अनुच्छेद के अंत में जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mozgás a bekezdés végére"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3291,7 +3459,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover ao Final do Parágrafo"
           }
         },
@@ -3378,6 +3546,12 @@
             "value" : "चयन बढ़ाते हुए अनुच्छेद के अंत में जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés kibővítése a bekezdés végéig"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3410,7 +3584,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover ao Final do Parágrafo Estendendo a Seleção"
           }
         },
@@ -3497,6 +3671,12 @@
             "value" : "पंक्ति के बाएँ छोर पर जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mozgás a sor bal szélére"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3529,7 +3709,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover ao Extremo Esquerdo da Linha"
           }
         },
@@ -3616,6 +3796,12 @@
             "value" : "चयन बढ़ाते हुए पंक्ति के बाएँ छोर पर जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés kibővítése a sor bal széléig"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3648,7 +3834,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover ao Extremo Esquerdo da Linha Estendendo a Seleção"
           }
         },
@@ -3735,6 +3921,12 @@
             "value" : "पंक्ति के दाएँ छोर पर जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mozgás a sor jobb szélére"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3767,7 +3959,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover ao Extremo Direito da Linha"
           }
         },
@@ -3854,6 +4046,12 @@
             "value" : "चयन बढ़ाते हुए पंक्ति के दाएँ छोर पर जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés kibővítése a sor jobb széléig"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3886,7 +4084,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover ao Extremo Direito da Linha Estendendo a Seleção"
           }
         },
@@ -3973,6 +4171,12 @@
             "value" : "एक पंक्ति ऊपर जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mozgás felfelé egy sorral"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4005,7 +4209,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover uma Linha para Cima"
           }
         },
@@ -4092,6 +4296,12 @@
             "value" : "चयन बढ़ाते हुए एक पंक्ति ऊपर जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés kibővítése felfelé egy sorral"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4124,7 +4334,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover uma Linha para Cima Estendendo a Seleção"
           }
         },
@@ -4211,6 +4421,12 @@
             "value" : "एक शब्द पीछे जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mozgás visszafelé egy szóval"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4243,7 +4459,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover uma Palavra para Trás"
           }
         },
@@ -4330,6 +4546,12 @@
             "value" : "चयन बढ़ाते हुए एक शब्द पीछे जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés kibővítése visszafelé egy szóval"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4362,7 +4584,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover uma Palavra para Trás Estendendo a Seleção"
           }
         },
@@ -4449,6 +4671,12 @@
             "value" : "एक शब्द आगे जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mozgás előre egy szóval"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4481,7 +4709,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover uma Palavra para Frente"
           }
         },
@@ -4568,6 +4796,12 @@
             "value" : "चयन बढ़ाते हुए एक शब्द आगे जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés kibővítése előre egy szóval"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4600,7 +4834,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover uma Palavra para Frente Estendendo a Seleção"
           }
         },
@@ -4687,6 +4921,12 @@
             "value" : "एक शब्द बाएँ जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mozgás balra egy szóval"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4719,7 +4959,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover uma Palavra à Esquerda"
           }
         },
@@ -4806,6 +5046,12 @@
             "value" : "चयन बढ़ाते हुए एक शब्द बाएँ जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés kibővítése balra egy szóval"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4838,7 +5084,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover uma Palavra à Esquerda Estendendo a Seleção"
           }
         },
@@ -4925,6 +5171,12 @@
             "value" : "एक शब्द दाएँ जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mozgás jobbra egy szóval"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4957,7 +5209,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover uma Palavra à Direita"
           }
         },
@@ -5044,6 +5296,12 @@
             "value" : "चयन बढ़ाते हुए एक शब्द दाएँ जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés kibővítése jobbra egy szóval"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5076,7 +5334,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover uma Palavra à Direita Estendendo a Seleção"
           }
         },
@@ -5163,6 +5421,12 @@
             "value" : "एक पृष्ठ नीचे जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mozgás lefelé egy oldallal"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5195,7 +5459,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover uma Página para Baixo"
           }
         },
@@ -5282,6 +5546,12 @@
             "value" : "चयन बढ़ाते हुए एक पृष्ठ नीचे जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés kibővítése lefelé egy oldallal"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5314,7 +5584,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover uma Página para Baixo Estendendo a Seleção"
           }
         },
@@ -5401,6 +5671,12 @@
             "value" : "एक पृष्ठ ऊपर जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mozgás felfelé egy oldallal"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5433,7 +5709,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover uma Página para Cima"
           }
         },
@@ -5520,6 +5796,12 @@
             "value" : "चयन बढ़ाते हुए एक पृष्ठ ऊपर जाएँ"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelölés kibővítése felfelé egy oldallal"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5552,7 +5834,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mover uma Página para Cima Estendendo a Seleção"
           }
         },
@@ -5639,6 +5921,12 @@
             "value" : "एक पंक्ति नीचे स्क्रॉल करें"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Görgetés lefelé egy sorral"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5671,7 +5959,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Rolar uma Linha para Baixo"
           }
         },
@@ -5758,6 +6046,12 @@
             "value" : "एक पंक्ति ऊपर स्क्रॉल करें"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Görgetés felfelé egy sorral"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5790,7 +6084,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Rolar uma Linha para Cima"
           }
         },
@@ -5877,6 +6171,12 @@
             "value" : "एक पृष्ठ नीचे स्क्रॉल करें"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Görgetés lefelé egy oldallal"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5909,7 +6209,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Rolar uma Página para Baixo"
           }
         },
@@ -5996,6 +6296,12 @@
             "value" : "एक पृष्ठ ऊपर स्क्रॉल करें"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Görgetés felfelé egy oldallal"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6028,7 +6334,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Rolar uma Página para Cima"
           }
         },
@@ -6115,6 +6421,12 @@
             "value" : "दस्तावेज़ के आरंभ तक स्क्रॉल करें"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Görgetés a dokumentum elejére"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6147,7 +6459,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Rolar para o Início do Documento"
           }
         },
@@ -6234,6 +6546,12 @@
             "value" : "दस्तावेज़ के अंत तक स्क्रॉल करें"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Görgetés a dokumentum végére"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6266,7 +6584,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Rolar para o Final do Documento"
           }
         },
@@ -6353,6 +6671,12 @@
             "value" : "कर्सर के आसपास के दो वर्ण आपस में बदलें"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Karakterek felcserélése"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6385,7 +6709,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Trocar Caracteres"
           }
         },
@@ -6472,6 +6796,12 @@
             "value" : "Yank"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Törölt szöveg beillesztése"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6504,7 +6834,7 @@
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Yank"
           }
         },

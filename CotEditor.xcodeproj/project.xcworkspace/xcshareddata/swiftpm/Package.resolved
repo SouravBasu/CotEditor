@@ -1,5 +1,5 @@
 {
-  "originHash" : "501e20932f4b358b39b9d99e2840ea3cb142adccdfb4d6b51a1737357a1bb032",
+  "originHash" : "fba958f29c9ee7313f3df23cb7c2774ea06407044f62dbcf1b4b5290ba018819",
   "pins" : [
     {
       "identity" : "sparkle",
@@ -78,8 +78,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/tree-sitter/tree-sitter-c-sharp",
       "state" : {
-        "revision" : "cac6d5fb595f5811a076336682d5d595ac1c9e85",
-        "version" : "0.23.5"
+        "revision" : "d4bbe18103c3380c6454085e589d2610938da142",
+        "version" : "0.24.0"
       }
     },
     {
@@ -186,8 +186,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/tree-sitter/tree-sitter-php",
       "state" : {
-        "revision" : "58d5643086ae60e93a3746cca648363ee97c8761",
-        "version" : "0.25.1"
+        "revision" : "c1e13490bd656b8869cd47e6f74997ed46750a08",
+        "version" : "0.25.2"
       }
     },
     {
@@ -222,8 +222,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/tree-sitter/tree-sitter-scala",
       "state" : {
-        "revision" : "e8728b1c62ea096c753a9a70325f77ebbf2192de",
-        "version" : "0.26.13"
+        "revision" : "c79c32802938e735c11877af1cff14a3ef88488e",
+        "version" : "0.26.14"
       }
     },
     {

@@ -47,8 +47,6 @@ class RegexTextView: NSTextView {
         }
     }
     
-    private var isValid = true
-    
     private let theme: RegexTheme<NSColor> = .default
     
     
@@ -80,7 +78,7 @@ class RegexTextView: NSTextView {
         let characterIndex = String.Index(utf16Offset: range.lowerBound, in: self.string)
         
         // select inside of brackets
-        if let pairRange = self.string.rangeOfSymbolPair(at: characterIndex, candidates: [SymbolPair("(", ")"), SymbolPair("[", "]")], ignoring: SymbolPair("[", "]")) {
+        if let pairRange = self.string.rangeOfSymbolPair(at: characterIndex, candidates: [SymbolPair("(", ")"), SymbolPair("[", "]")], ignoring: SymbolPair("[", "]"), escapeCharacter: "\\") {
             return NSRange(pairRange, in: self.string)
         }
         
@@ -99,7 +97,7 @@ class RegexTextView: NSTextView {
             !stillSelectingFlag
         else { return }
         
-        self.highlightMatchingSymbol(candidates: [SymbolPair("(", ")"), SymbolPair("[", "]")], ignoring: SymbolPair("[", "]"))
+        self.highlightMatchingSymbol(candidates: [SymbolPair("(", ")"), SymbolPair("[", "]")], ignoring: SymbolPair("[", "]"), escapeCharacter: "\\")
     }
     
     
@@ -108,6 +106,6 @@ class RegexTextView: NSTextView {
     /// Highlights the content string as a regular expression pattern.
     private func invalidateRegularExpression() {
         
-        self.isValid = self.highlightAsRegularExpressionPattern(mode: self.parseMode, theme: self.theme, enabled: self.isRegularExpressionMode)
+        self.highlightAsRegularExpressionPattern(mode: self.parseMode, theme: self.theme, enabled: self.isRegularExpressionMode)
     }
 }

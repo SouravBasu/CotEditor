@@ -1,19 +1,77 @@
 # Change Log
 
-7.2.0-beta.2 (unreleased)
+7.2.1 (unreleased)
 --------------------------
+
+### New Features
+
+- Add the AsciiDoc, WebVTT, and SRT syntaxes.
+
+
+### Improvements
+
+- Improve VoiceOver support.
+- Update tree-sitter-scala to 0.26.14.
+
+
+### Fixes
+
+- Fix an issue in the file browser where the app could crash when a file or folder was added to a subfolder while filtering.
+- Fix an issue where the replacement result in the Find window did not appear when the replacement text is empty.
+- Fix an issue where the Copy File Path command didn’t copy the path as plain text so that it couldn’t be pasted as a path in some apps.
+- Fix an issue where editing a mode in Settings could reset the indent width of documents that had switched modes.
+- Fix an issue on CotEditor 7.2.0 where the import menu in the General settings pane could still list settings copies that had already been deleted from iCloud.
+- Fix an issue in the vertical text orientation where customizing shortcuts for text editing commands could make shortcuts with arrow keys perform a different command or stop working.
+
+
+
+7.2.0 (2026-11-28)
+--------------------------
+
+### Fixes
+
+- [trivial] Fix an issue in the Find window where escaped parentheses and brackets, such as `\(`, were treated as pairs in a regular expression when highlighting the matching one or selecting the pair by double-clicking.
+
+
+
+7.2.0-rc (2026-11-21)
+--------------------------
+
+### New Features
+
+- Add the Hungarian localization (thanks to Torma Zsolt!).
+
 
 ### Improvements
 
 - Improve the performance of undo and redo in large documents.
+- Improve the performance of the file browser when many files in the opened folder change at once.
 - Update the AppleScript, BBCode, CoffeeScript, Dart, Erlang, Fortran, Git Config, INI, jq, JSON, Markdown, Perl, R, reStructuredText, SVG, Tcl, Verilog, XML, DTD, and YAML syntaxes to improve performance and highlighting accuracy.
+- Improve VoiceOver support (thanks to Torma Zsolt!).
+- Update tree-sitter-c-sharp to 0.24.0.
+- Update tree-sitter-php to 0.25.2.
+- [trivial] Display the setting name in the error message when importing a setting fails.
+- [trivial] Display errors in the `cot` command as a brief message instead of a Python traceback.
 - [beta] Optimize regular-expression-based syntax highlighting in large documents.
-- [beta] Update Czech and Polish localizations.
+- [beta] Update Czech, Polish, and Portuguese localizations.
 
 
-### Known Issues
+### Fixes
 
-- The text added in CotEditor 7.2.0 is not yet localized in Portuguese.
+- Fix several issues where the editor’s font and indentation were reset, such as when opening documents with the “Detect indent style on document opening” option, splitting the editor, or relaunching the app.
+- Fix several issues in the `cot` command, such as where the `--new` option could empty existing files or the `--wait` option stopped waiting when the window was minimized.
+- Fix an issue where Keyboard Maestro and other accessibility tools could not find the Text menu.
+- Fix an issue in the file browser where the item with the old name remained after changing only the capitalization of its name.
+- Fix an issue in the file browser where changes were no longer reflected after renaming or moving the opened folder or its subfolders.
+- Fix an issue in the file browser where both a file and a folder with the same name appeared after one replaced the other.
+- Fix an issue in the file browser where filtering did not work when the folder contained a subfolder that could not be read.
+- Fix an issue in the file browser where the filter results were not updated correctly after files were changed outside the app.
+- Fix an issue where importing a settings archive exported from CotEditor 6.2 failed if it included custom syntaxes.
+- Fix an issue where the AppleScript `replace` command could fail to replace a single match when the regular expression used lookahead.
+- [trivial] Fix an issue in the file browser where filtering with only certain combining marks showed all items.
+- [trivial] Fix an issue where importing a settings archive failed if it contained hidden files, such as .DS_Store.
+- [trivial] Fix an issue where importing a setting listed it twice if a custom setting with the same name but different capitalization already existed.
+- [trivial] Fix an issue where the line and column of the insertion point in the status bar could remain outdated after the document was reloaded with changes made outside the app.
 
 
 

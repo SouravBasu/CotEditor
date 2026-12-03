@@ -148,7 +148,6 @@ struct OutlineInspectorView: View, HostedPaneView {
         var document: TextDocument? { get set }
         var isPresented: Bool { get set }
         
-        var items: [Item] { get }
         var selection: Item.ID? { get set }
         var outlineNodes: [OutlineNode] { get }
         var outlineAllIDs: [OutlineItem.ID] { get }
@@ -230,6 +229,7 @@ struct OutlineInspectorView: View, HostedPaneView {
             
             FilterField(text: $model.filterString)
                 .autosaveName("OutlineSearch")
+                .accessibilityLabel(.init("Outline filter", table: "Document", comment: "accessibility label"))
                 .accessibilityAddTraits(.isSearchField)
                 .controlSize(.regular)
         }
@@ -448,8 +448,14 @@ private final class OutlineBuildNode {
         var items: [Item] = []
         var selection: Item.ID?
         var filterString: String = ""
-        var outlineNodes: [OutlineNode] = []
-        var outlineAllIDs: [OutlineItem.ID] = []
+        
+        var outlineNodes: [OutlineNode] {
+            
+            OutlineBuildNode.build(from: self.items).roots
+                .compactMap { $0.filteredNode(filter: self.filterString) }
+        }
+        
+        var outlineAllIDs: [OutlineItem.ID]  { self.items.map(\.id) }
     }
     
     @Previewable @State var model = MockedModel(items: [

@@ -231,27 +231,27 @@ private struct FindPanelFieldAccessoryView: View {
     
     var body: some View {
         
-        if !self.text.isEmpty {
-            HStack(alignment: .firstTextBaseline, spacing: 4) {
-                if let result {
-                    Text(result)
-                        .monospacedDigit()
-                        .padding(.horizontal, 2)
-                        .foregroundStyle(.tertiary)
-                        .background(.background)
-                        .clipShape(.rect(cornerRadius: 2))
-                }
-                
-                Button(.init("Clear", table: "TextFind", comment: "verb; button"), systemImage: "xmark") {
+        HStack(alignment: .firstTextBaseline, spacing: 4) {
+            if let result {
+                Text(result)
+                    .monospacedDigit()
+                    .padding(.horizontal, 2)
+                    .foregroundStyle(.tertiary)
+                    .background(.background)
+                    .clipShape(.rect(cornerRadius: 2))
+            }
+            
+            if !self.text.isEmpty {
+                Button(.init("Action.clear.label", defaultValue: "Clear"), systemImage: "xmark") {
                     self.text = ""
                 }
                 .symbolVariant(.circle.fill)
                 .buttonStyle(.borderless)
                 .labelStyle(.iconOnly)
             }
-            .controlSize(.small)
-            .padding(5)
         }
+        .controlSize(.small)
+        .padding(5)
     }
 }
 
@@ -343,6 +343,7 @@ private struct FindTextField: NSViewRepresentable {
         textView.allowsUndo = true
         textView.delegate = context.coordinator
         textView.setValue(String(localized: self.prompt), forKey: "placeholderString")  // private property in NSTextView
+        textView.setAccessibilityLabel(String(localized: self.prompt))
         textView.action = self.action
         
         let scrollView = SynchronizedScrollView()
